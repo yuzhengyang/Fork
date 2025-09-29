@@ -1,8 +1,28 @@
-First Name: Simone
+Crimson
 
-Location: Dubai
+Orange
 
-Certification: Front-End Developer
+Blue
+
+Cyan
+
+Yellow
+
+Charcoal
+
+Khaki
+
+Coral
+
+Silver
+
+Fuchsia
+
+Purple
+
+Brown
+
+Red
 
 
 
